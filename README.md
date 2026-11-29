@@ -14,6 +14,7 @@ Site estático, sem etapa de build: HTML, CSS e JavaScript puros. O GitHub Pages
 | `assets/js/site.js` | Animações, rotas, física da Stack, WhatsApp |
 | `media/` | Vídeos e imagens otimizados |
 | `ux/` | Portfólio de UX/UI (Product Design), publicado em https://jackdsgn.github.io/ux/ |
+| `achados/` | Links dos produtos do AliExpress mostrados nos vídeos do TikTok, em https://jackdsgn.github.io/achados/ (lista `PRODUTOS` no próprio `index.html`, capas 640x800 em `achados/img/`) |
 | `assets/img/og.jpg` | Imagem que aparece quando o link é compartilhado |
 
 ## Adicionar um projeto
